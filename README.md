@@ -8,7 +8,7 @@
 
 <img src="preview.png" alt="Dispatch" width="820">
 
-<sub>Shown under the Files panel in the Pixel HQ Plus layout. On its own, Dispatch docks as a column on the right.</sub>
+<sub>A stuck Claude Code agent, its reason read from the screen and its choices as buttons. On its own, Dispatch docks as a column on the right of your window.</sub>
 
 </div>
 
