@@ -4,6 +4,8 @@ A column that shows which agents are stuck and why, with their choices as button
 
 ![Dispatch](preview.png)
 
+This is the brief for building Dispatch from an empty folder. The files in this repo are one build of it.
+
 ## What you see
 
 Catppuccin Mocha, JetBrains Mono, Pixel HQ boxes: 2 px notched frames with a 2 px offset shadow (`#11111b`).
