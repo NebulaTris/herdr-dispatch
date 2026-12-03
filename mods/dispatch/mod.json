@@ -1,0 +1,19 @@
+{
+  "place": "right",
+  "size": 380,
+  "title": "Dispatch",
+  "palette": [
+    {
+      "title": "Dispatch: say a task",
+      "group": "Dispatch",
+      "words": "dispatch voice talk task spawn agent sheepdog",
+      "command": "dispatch.listen"
+    },
+    {
+      "title": "Dispatch: type a task",
+      "group": "Dispatch",
+      "words": "dispatch task spawn agent new",
+      "command": "dispatch.focus"
+    }
+  ]
+}
